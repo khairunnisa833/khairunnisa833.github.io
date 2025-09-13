@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <!-- bosstrep icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <!-- swiper js -->
+    <link
+  rel="stylesheet"
+  href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"
+/>
+<!-- italic -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lato&family=Outfit:wght@100..900&family=Playwrite+AU+QLD:wght@100..400&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+
+    <header>
+        <div class="logo">
+            <span><i class="bi bi-asterisk"></i></span>
+            <p>Ko <span>Travel</span></p>
+        </div>
+        <ul class="navlist">
+            <li class="hide-menu"><i class="bi bi-x-lg" onclick="tutup()"></i></li>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#destination">Destination</a></li>
+            <li><a href="#testimonials">Testimonials</a></li>
+            <li><a href="#galery">Galery</a></li>
+            <li><a href="#contact">Contact</a></li>
+            <li><i class="bi bi-moon-fill" onclick="bulann()"></i></li>
+        </ul>
+        <span class="menu"><i class="bi bi-list" onclick="buka()"></i></span>
+    </header>
+    <section class="home">
+        <div class="kotak">
+            <div class="bagan-left">
+            <h2>Your Journey Starts Here</h2>
+            <p>Discover amazing destinations, book affordable trips, enjoy local experiences, and create unforgettable memories with our trusted travel platform today!</p>
+            
+            <div class="bg1-cons">
+            <button>Explore The World <span><i class="bi bi-arrow-right"></i></span></button>
+            </div>
+            </div>
+
+        <div class="bagan-right">
+            <!-- <div class="gambar">
+                <img src="gambar/img1.png" alt="gambarsatu">
+            </div> -->
+
+            <!-- Swiper -->
+  <div class="swiper mySwiper1">
+    <div class="swiper-wrapper">
+      <div class="swiper-slide">
+            <img src="gambar/img1.png" alt="">
+      </div>
+      <div class="swiper-slide">
+            <img src="gambar/img2.png" alt="">
+      </div>
+      <div class="swiper-slide">
+            <img src="gambar/img3.png" alt="">
+      </div>
+      <div class="swiper-slide">
+            <img src="gambar/img5.png" alt="">
+      </div>
+      
+    </div>
+    <div class="swiper-button-next"></div>
+    <div class="swiper-button-prev"></div>
+    <div class="swiper-pagination"></div>
+  </div>
+        </div>
+
+        </div>
+    
+        
+        
+        
+    </section>
+
+
+<section class="destination" id="destination">
+    <div class="judul">
+    <h2>Find Your Best <br> Destination</h2>
+    </div>
+
+    <div class="desti-kotak">
+
+       
+              <!-- Swiper 2-->
+  <div class="swiper mySwiper2">
+    <div class="swiper-wrapper">
+      <div class="swiper-slide">
+        <div class="slide-isi">
+          <img src="gambar/img6.png" alt="">
+        </div>
+        
+        <div class="isi">
+                <p class="kota">Candi</p>
+                <h5>Monumen</h5>
+                <p>Indonesia</p>
+        </div>
+      </div>
+      <div class="swiper-slide">
+        <div class="slide-isi">
+          <img src="gambar/img3.png" alt="">
+        </div>
+        
+        <div class="isi">
+                <p class="kota">Lapangan</p>
+                <h5>kota</h5>
+                <p>Indonesia</p>
+        </div>
+      </div>
+      <div class="swiper-slide">
+        <div class="slide-isi">
+          <img src="gambar/img2.png" alt="">
+        </div>
+        
+        <div class="isi">
+                <p class="kota">Paris</p>
+                <h5>Lorem</h5>
+                <p>Paris</p>
+        </div>
+      </div>
+      <div class="swiper-slide">
+        <div class="slide-isi">
+          <img src="gambar/img1.png" alt="">
+        </div>
+        
+        <div class="isi">
+                <p class="kota">Perumahan</p>
+                <h5>Kota Langsa</h5>
+                <p>Aceh</p>
+        </div>
+      </div>
+      <div class="swiper-slide">
+        <div class="slide-isi">
+        <img src="gambar/img5.png" alt="">
+        </div>
+        
+        <div class="isi">
+                <p class="kota">Borobudur</p>
+                <h5>Peninggalan</h5>
+                <p>Indonesia</p>
+        </div>
+      </div>
+      <div class="swiper-slide">
+        <div class="slide-isi">
+          <img src="gambar/img2.png" alt="">
+        </div>
+        
+        <div class="isi">
+                <p class="kota">Paris</p>
+                <h5>City</h5>
+                <p>Paris</p>
+        </div>
+      </div>
+      
+    </div>
+    <div class="swiper-pagination2"></div>
+  </div>
+
+        
+       
+    </div>
+</section>
+
+
+<section class="testimonials" id="testimonials">
+  <div class="judul">
+    <h2>See What <br> They're Saying</h2>
+  </div>
+  <div class="testi-kotak">
+    <div class="testi-left">
+      
+    </div>
+    <div class="testi-right">
+      <h4 id="judul">Raja Ampat</h4>
+      <p id="deskripsi">Surga tropis dengan kekayaan bawah laut yang menjadi idaman para penyelam dunia.</p>
+      <div class="people">
+        <img src="gambar/wnt1.png"  width="60px" height="60px" id="foto">
+        <div class="nama">
+          <h5 id="nama">Wika</h5>
+        <span id="profesi">Influencer</span>
+        </div>
+        
+      </div>
+      <div class="panah">
+        <i class="bi bi-arrow-right" id="next"></i>
+        <i class="bi bi-arrow-left" id="prev"></i>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="galery" id="gallery">
+  <div class="judul">
+    <h2>Gallery</h2>
+    </div>
+    <div class="galery-kotak" id="galery">
+    
+    <div class="item">
+      <img src="gambar/gambar1.png" alt="gambar">
+    </div>
+    <div class="item">
+      <img src="gambar/gambar2.png" alt="gambar">
+    </div>
+    <div class="item">
+      <img src="gambar/gambar6.png" alt="gambar">
+    </div>
+    <div class="item">
+      <img src="gambar/gmbr4.png" alt="gambar">
+    </div>
+    </div>
+
+</section>
+
+<section class="contact" id="contact">
+  <div class="contact-kolom">
+    <div class="contact-left">
+      <h2>Your Journey Starts Here</h2> 
+      <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Asperiores assumenda necessitatibus tenetur optio. </p>
+      
+      <form>
+        <input type="text" id="nama" placeholder="Enter your email">
+        <button>Join our newsletter <span><i class="bi bi-arrow-right"></i></span></button>
+      </form>
+    </div>
+    <div class="contact-right">
+      <div class="gambar">
+        <img src="gambar/gambar6.png" alt="gambar aja">
+      </div>
+    </div>
+  </div>
+</section>
+
+  <div class="bawah">
+    <div class="bawah-kolom">
+      <div class="b-kiri">
+        <div class="logo">
+            <span><i class="bi bi-asterisk"></i></span>
+            <p>Ko <span>Travel</span></p>
+        </div>
+      </div>
+      <div class="b-kanan">
+        <div class="item">
+          <h5>About</h5>
+          <p>About Us</p>
+          <p>Features</p>
+        </div>
+        <div class="item">
+          <h5>Contact</h5>
+          <p>Call Center</p>
+          <p>Support</p>
+        </div>
+          <div class="item">
+          <h5>Support</h5>
+          <p>Privacy Policy</p>
+          <p>Term and Services</p>
+        </div>
+        <div class="item">
+          <h5>Social</h5>
+          <i class="bi bi-facebook"></i>
+          <i class="bi bi-instagram"></i>
+          <i class="bi bi-twitter-x"></i>
+        </div>
+      </div>
+    </div>
+
+    <div class="panah-bawah">
+      <i class="bi bi-arrow-up"></i>
+    </div>
+  </div>
+
+
+
+
+    <script src="scripts.js"></script>
+
+    
+    <!-- swiper.js -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+    <script>
+    var swiper = new Swiper(".mySwiper1", {
+      pagination: {
+        el: ".swiper-pagination",
+        type: "fraction",
+      },
+      navigation: {
+        nextEl: ".swiper-button-next",
+        prevEl: ".swiper-button-prev",
+      },
+    });
+  </script>
+
+   <!-- Initialize Swiper 2-->
+  <script>
+    var swiper = new Swiper(".mySwiper2", {
+      slidesPerView: 3,
+      spaceBetween: 30,
+      pagination: {
+        el: ".swiper-pagination2",
+        clickable: true,
+      },
+       breakpoints: {
+      0: { // untuk layar kecil hingga 576px
+        slidesPerView: 1,
+        spaceBetween: 16,
+      },
+      577: { // untuk layar lebih besar dari 576px
+        slidesPerView: 2, // atau bebas sesuai kebutuhan
+        spaceBetween: 20,
+      },
+      768: { // untuk layar lebih besar dari 576px
+        slidesPerView: 3, // atau bebas sesuai kebutuhan
+        spaceBetween: 30,
+      }
+    }
+    });
+  </script>
+
+</body>
+</html>
